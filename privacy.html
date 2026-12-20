@@ -1,3 +1,161 @@
-<h1>Privacy policy</h1>
-<p>KK rclone backup accesses Google Drive files only to sync them to the user's own computer. Access tokens are stored locally on that computer. No data is sold or shared with third parties.</p>
-<p>Contact: drustedcoderkk@gmail.com</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy policy</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+    :root {
+      --bg-deep: #0b1020;
+      --bg-mid: #111a33;
+      --card: rgba(255, 255, 255, 0.055);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --text: #eef2ff;
+      --text-dim: #a8b3cf;
+      --accent: #5eead4;
+      --accent-2: #60a5fa;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      min-height: 100%;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background:
+        radial-gradient(1100px 600px at 12% -10%, rgba(96, 165, 250, 0.18), transparent 60%),
+        radial-gradient(900px 550px at 110% 15%, rgba(94, 234, 212, 0.14), transparent 55%),
+        radial-gradient(800px 800px at 50% 120%, rgba(129, 140, 248, 0.16), transparent 60%),
+        linear-gradient(160deg, var(--bg-deep), var(--bg-mid));
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 24px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* soft floating orbs */
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(70px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.5;
+      animation: drift 14s ease-in-out infinite alternate;
+    }
+    body::before {
+      width: 320px;
+      height: 320px;
+      background: rgba(96, 165, 250, 0.35);
+      top: -80px;
+      left: -60px;
+    }
+    body::after {
+      width: 280px;
+      height: 280px;
+      background: rgba(94, 234, 212, 0.3);
+      bottom: -70px;
+      right: -50px;
+      animation-delay: -7s;
+    }
+    @keyframes drift {
+      from { transform: translate3d(0, 0, 0) scale(1); }
+      to   { transform: translate3d(30px, 26px, 0) scale(1.08); }
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      max-width: 640px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 56px 52px;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(26px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      background: linear-gradient(100deg, #ffffff 15%, var(--accent-2) 55%, var(--accent) 90%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      margin-bottom: 24px;
+    }
+
+    p {
+      font-size: 1.075rem;
+      line-height: 1.8;
+      color: var(--text-dim);
+      max-width: 56ch;
+      margin-bottom: 24px;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    p a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px solid rgba(94, 234, 212, 0.35);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    p a:hover {
+      color: #7dd3fc;
+      border-color: rgba(125, 211, 252, 0.7);
+    }
+    p a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 560px) {
+      .card { padding: 40px 26px; border-radius: 20px; }
+      p { font-size: 1.025rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Privacy policy</h1>
+    <p>KK rclone backup accesses Google Drive files only to sync them to the user's own computer. Access tokens are stored locally on that computer. No data is sold or shared with third parties.</p>
+    <p>Contact: <a href="mailto:drustedcoderkk@gmail.com">drustedcoderkk@gmail.com</a></p>
+  </main>
+</body>
+</html>
